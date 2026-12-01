@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "49a2dceee4707cb2053147dfea82a9ad",
+    "content-hash": "f21b4f28c797dd12884226d3d6f20174",
     "packages": [
         {
             "name": "eftec/bladeone",
@@ -304,16 +304,16 @@
         },
         {
             "name": "wpbones/wpbones",
-            "version": "v3.4.1",
+            "version": "v3.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wpbones/WPBones.git",
-                "reference": "4de828a82cfc80aac7fc6756e4c22449fcd507a0"
+                "reference": "de30e0b9f1a4a61ea4c79fb81601d89ac162e025"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wpbones/WPBones/zipball/4de828a82cfc80aac7fc6756e4c22449fcd507a0",
-                "reference": "4de828a82cfc80aac7fc6756e4c22449fcd507a0",
+                "url": "https://api.github.com/repos/wpbones/WPBones/zipball/de30e0b9f1a4a61ea4c79fb81601d89ac162e025",
+                "reference": "de30e0b9f1a4a61ea4c79fb81601d89ac162e025",
                 "shasum": ""
             },
             "require": {
@@ -364,8 +364,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-26T12:54:22+00:00",
-            "published-time": "2026-11-26T12:54:48+00:00"
+            "time": "2026-12-01T16:22:07+00:00",
+            "published-time": "2026-12-01T16:23:47+00:00"
         },
         {
             "name": "wpbones/wpkirk-helpers",
