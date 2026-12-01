@@ -29,7 +29,7 @@ module.exports = [
   },
   {
     ...jestPlugin.configs['flat/recommended'],
-    files: ['**/__tests__/**/*.[jt]s?(x)', '**/?(*.)test.[jt]s?(x)'],
+    files: ['**/__tests__/**/*.[jt]s?(x)', '**/?(*.)@(test|spec).[jt]s?(x)'],
   },
   {
     rules: {
