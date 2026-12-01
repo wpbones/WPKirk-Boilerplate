@@ -15,8 +15,8 @@
     }
   ],
   "support": {
-    "issues": "https://github.com/wpbones/WPKirk/issues",
-    "source": "https://github.com/wpbones/WPKirk/"
+    "issues": "https://github.com/wpbones/WPKirk-Boilerplate/issues",
+    "source": "https://github.com/wpbones/WPKirk-Boilerplate"
   },
   "require": {
     "php": ">=8.1",
