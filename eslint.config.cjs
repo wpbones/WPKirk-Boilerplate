@@ -15,7 +15,18 @@ const prettierConfig = JSON.parse(fs.readFileSync(path.join(__dirname, '.prettie
 
 module.exports = [
   { ignores: ['public/**', 'vendor/**', 'node_modules/**', 'resources/assets/js/prism.js'] },
+  // ESLint discovers only .js, .mjs and .cjs by itself: name the others, as @wordpress/scripts'
+  // default config does, or a .jsx file is skipped without a word.
+  { files: ['**/*.jsx', '**/*.ts', '**/*.tsx', '**/*.mts', '**/*.cts'] },
   ...wpPlugin.configs.recommended,
+  {
+    languageOptions: {
+      parserOptions: {
+        requireConfigFile: false,
+        babelOptions: { presets: [require.resolve('@wordpress/babel-preset-default')] },
+      },
+    },
+  },
   {
     ...jestPlugin.configs['flat/recommended'],
     files: ['**/__tests__/**/*.[jt]s?(x)', '**/?(*.)test.[jt]s?(x)'],
