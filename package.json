@@ -8,7 +8,7 @@
     "test:watch": "wp-scripts test-unit-jest --watch",
     "format": "wp-scripts format",
     "format:check": "prettier --check --ignore-path .prettierignore \"**/*.{js,jsx,json,ts,tsx,yml,yaml}\"",
-    "lint": "wp-scripts lint-js resources/",
+    "lint": "wp-scripts lint-js resources/ --no-error-on-unmatched-pattern",
     "lint:style": "wp-scripts lint-style 'resources/**/*.{css,scss}'",
     "check-engines": "wp-scripts check-engines",
     "check-licenses": "wp-scripts check-licenses",
@@ -23,9 +23,11 @@
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
     "@wordpress/babel-preset-default": "^8.55.0",
+    "@wordpress/eslint-plugin": "^28.2.0",
     "@wordpress/jest-preset-default": "^14.2.0",
     "@wordpress/scripts": "^37.2.0",
     "babel-jest": "^30.5.0",
+    "eslint-plugin-jest": "^29.17.2",
     "glob": "^13.0.7",
     "jest": "^30.5.0",
     "jest-environment-jsdom": "^30.5.0",
@@ -34,5 +36,9 @@
     "prettier": "npm:wp-prettier@^3.9.6",
     "typescript": "^5.9.3",
     "webpack-remove-empty-scripts": "^1.1.0"
+  },
+  "dependencies": {
+    "@wordpress/element": "^10.2.0",
+    "@wordpress/i18n": "^7.2.0"
   }
 }
