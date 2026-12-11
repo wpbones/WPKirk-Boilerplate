@@ -1,0 +1,7 @@
+{
+  "//": "This boilerplate's own commands, for Undolog Desk (Comandi: Verifica runs verify from the root). setup is the README's and CLAUDE.md's install; verify is package.json's checks, then CLAUDE.md's build; dev is wp-scripts' watcher. No clean-up is named here, so settle is empty.",
+  "setup": ["composer install", "yarn install"],
+  "verify": ["yarn lint", "yarn lint:style", "yarn format:check", "yarn test", "yarn build"],
+  "dev": ["yarn dev"],
+  "settle": []
+}
